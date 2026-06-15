@@ -43,17 +43,8 @@ urllib3==2.5.0
 # Security
 cryptography==45.0.6
 
-# Data processing and analysis
-pandas==2.2.2
-numpy==1.26.4
-
-# Visualization
-matplotlib==3.9.2
-seaborn==0.13.2
-
-# Machine learning (if needed)
-scikit-learn==1.5.2
-scipy==1.13.1
+# Data processing and analysis (removed - not used in project, caused build failures on Render)
+# pandas, numpy, matplotlib, seaborn, scikit-learn, scipy removed
 
 # Utilities
 six==1.17.0
