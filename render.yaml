@@ -2,6 +2,7 @@ services:
   - type: web
     name: takeopinion
     env: python
+    runtime: python-3.12
     buildCommand: "./build.sh"
     startCommand: "gunicorn --bind 0.0.0.0:$PORT takeopinion.wsgi:application"
     envVars:
@@ -14,7 +15,7 @@ services:
       - key: ALLOWED_HOSTS
         value: ".onrender.com,takeopinionclientproject.onrender.com"
       - key: PYTHON_VERSION
-        value: "3.11"
+        value: "3.12"
       - key: PORT
         value: "8000"
       - key: RENDER_NUM_WEB_WORKERS
