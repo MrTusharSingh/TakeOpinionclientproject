@@ -44,16 +44,16 @@ urllib3==2.5.0
 cryptography==45.0.6
 
 # Data processing and analysis
-pandas==2.3.1
-numpy==2.3.2
+pandas==2.2.2
+numpy==1.26.4
 
 # Visualization
-matplotlib==3.10.0
+matplotlib==3.9.2
 seaborn==0.13.2
 
 # Machine learning (if needed)
-scikit-learn==1.7.1
-scipy==1.16.1
+scikit-learn==1.5.2
+scipy==1.13.1
 
 # Utilities
 six==1.17.0
